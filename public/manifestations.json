@@ -1,0 +1,3901 @@
+{
+  "metadata": {
+    "schemaVersion": 2,
+    "anonymized": true,
+    "synthetic": false,
+    "unit": "case",
+    "year": 2026,
+    "years": [
+      2026
+    ],
+    "cases": 389,
+    "countries": 25,
+    "authors": [
+      {
+        "id": "police",
+        "labelKey": "actor.policeFull",
+        "shortKey": "actor.policeFull",
+        "color": "#cf304a",
+        "count": 244
+      },
+      {
+        "id": "other",
+        "labelKey": "actor.otherFull",
+        "shortKey": "actor.otherFull",
+        "color": "#356fa4",
+        "count": 144
+      },
+      {
+        "id": "multiple",
+        "labelKey": "actor.multipleFull",
+        "shortKey": "actor.multipleFull",
+        "color": "#7d6f91",
+        "count": 1
+      }
+    ],
+    "violenceTypes": [
+      {
+        "id": "physical",
+        "labelKey": "type.physical",
+        "shortKey": "type.physicalShort",
+        "color": "#223943",
+        "count": 214
+      },
+      {
+        "id": "arrest",
+        "labelKey": "type.arrest",
+        "shortKey": "type.arrestShort",
+        "color": "#8a634b",
+        "count": 64
+      },
+      {
+        "id": "verbal",
+        "labelKey": "type.verbal",
+        "shortKey": "type.verbalShort",
+        "color": "#bf9129",
+        "count": 52
+      },
+      {
+        "id": "obstruction",
+        "labelKey": "type.obstruction",
+        "shortKey": "type.obstructionShort",
+        "color": "#277e92",
+        "count": 36
+      },
+      {
+        "id": "seizure",
+        "labelKey": "type.seizure",
+        "shortKey": "type.seizureShort",
+        "color": "#4e897a",
+        "count": 15
+      },
+      {
+        "id": "unspecified",
+        "labelKey": "type.unspecified",
+        "shortKey": "type.unspecifiedShort",
+        "color": "#929ca5",
+        "count": 8
+      }
+    ],
+    "typical": {
+      "size": 100,
+      "method": "largest-remainder-by-author-then-category"
+    }
+  },
+  "records": [
+    {
+      "id": "CASE-0001",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0002",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0003",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0004",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0005",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0006",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0007",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "seizure"
+    },
+    {
+      "id": "CASE-0008",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0009",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0010",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0011",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0012",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0013",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0014",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0015",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0016",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0017",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0018",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0019",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0020",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0021",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0022",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0023",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0024",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0025",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0026",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0027",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0028",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0029",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0030",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0031",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0032",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0033",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0034",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0035",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0036",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0037",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0038",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0039",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0040",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0041",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0042",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0043",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0044",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0045",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0046",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0047",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0048",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0049",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "seizure"
+    },
+    {
+      "id": "CASE-0050",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "unspecified"
+    },
+    {
+      "id": "CASE-0051",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0052",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0053",
+      "country": "Albanie",
+      "countryCode": "AL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0054",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0055",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0056",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0057",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0058",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0059",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0060",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0061",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0062",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0063",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0064",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0065",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0066",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0067",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0068",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0069",
+      "country": "Argentine",
+      "countryCode": "AR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0070",
+      "country": "Bolivie",
+      "countryCode": "BO",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0071",
+      "country": "Bolivie",
+      "countryCode": "BO",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0072",
+      "country": "Bolivie",
+      "countryCode": "BO",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0073",
+      "country": "Bolivie",
+      "countryCode": "BO",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0074",
+      "country": "Bolivie",
+      "countryCode": "BO",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0075",
+      "country": "Bolivie",
+      "countryCode": "BO",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0076",
+      "country": "Bolivie",
+      "countryCode": "BO",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "unspecified"
+    },
+    {
+      "id": "CASE-0077",
+      "country": "Bolivie",
+      "countryCode": "BO",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "unspecified"
+    },
+    {
+      "id": "CASE-0078",
+      "country": "Bolivie",
+      "countryCode": "BO",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "unspecified"
+    },
+    {
+      "id": "CASE-0079",
+      "country": "Bolivie",
+      "countryCode": "BO",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0080",
+      "country": "Bolivie",
+      "countryCode": "BO",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0081",
+      "country": "Bolivie",
+      "countryCode": "BO",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0082",
+      "country": "Chili",
+      "countryCode": "CL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0083",
+      "country": "Chili",
+      "countryCode": "CL",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0084",
+      "country": "Colombie",
+      "countryCode": "CO",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0085",
+      "country": "Colombie",
+      "countryCode": "CO",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0086",
+      "country": "Colombie",
+      "countryCode": "CO",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0087",
+      "country": "Colombie",
+      "countryCode": "CO",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0088",
+      "country": "Colombie",
+      "countryCode": "CO",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0089",
+      "country": "Équateur",
+      "countryCode": "EC",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0090",
+      "country": "Équateur",
+      "countryCode": "EC",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0091",
+      "country": "Équateur",
+      "countryCode": "EC",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0092",
+      "country": "Équateur",
+      "countryCode": "EC",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0093",
+      "country": "Équateur",
+      "countryCode": "EC",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0094",
+      "country": "Équateur",
+      "countryCode": "EC",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0095",
+      "country": "Équateur",
+      "countryCode": "EC",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0096",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0097",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0098",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0099",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0100",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0101",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0102",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0103",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0104",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0105",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0106",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0107",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0108",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0109",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0110",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0111",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0112",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0113",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0114",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0115",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0116",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0117",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0118",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0119",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0120",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0121",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0122",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0123",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0124",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0125",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0126",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0127",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0128",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0129",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0130",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0131",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0132",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0133",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0134",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0135",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0136",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0137",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0138",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "seizure"
+    },
+    {
+      "id": "CASE-0139",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "unspecified"
+    },
+    {
+      "id": "CASE-0140",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "unspecified"
+    },
+    {
+      "id": "CASE-0141",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0142",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0143",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0144",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0145",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0146",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0147",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0148",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0149",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0150",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0151",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0152",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0153",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0154",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0155",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0156",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0157",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0158",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0159",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0160",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0161",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0162",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0163",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0164",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0165",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0166",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0167",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0168",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0169",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0170",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0171",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0172",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0173",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0174",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0175",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0176",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0177",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0178",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0179",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0180",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0181",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0182",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0183",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0184",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0185",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0186",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0187",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0188",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0189",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0190",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0191",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0192",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0193",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0194",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0195",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0196",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "seizure"
+    },
+    {
+      "id": "CASE-0197",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "seizure"
+    },
+    {
+      "id": "CASE-0198",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "seizure"
+    },
+    {
+      "id": "CASE-0199",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "seizure"
+    },
+    {
+      "id": "CASE-0200",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "seizure"
+    },
+    {
+      "id": "CASE-0201",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0202",
+      "country": "France",
+      "countryCode": "FR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0203",
+      "country": "Royaume-Uni",
+      "countryCode": "GB",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0204",
+      "country": "Royaume-Uni",
+      "countryCode": "GB",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "seizure"
+    },
+    {
+      "id": "CASE-0205",
+      "country": "Royaume-Uni",
+      "countryCode": "GB",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0206",
+      "country": "Royaume-Uni",
+      "countryCode": "GB",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0207",
+      "country": "Royaume-Uni",
+      "countryCode": "GB",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0208",
+      "country": "Royaume-Uni",
+      "countryCode": "GB",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0209",
+      "country": "Royaume-Uni",
+      "countryCode": "GB",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0210",
+      "country": "Royaume-Uni",
+      "countryCode": "GB",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0211",
+      "country": "Guatemala",
+      "countryCode": "GT",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0212",
+      "country": "Guatemala",
+      "countryCode": "GT",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0213",
+      "country": "Indonésie",
+      "countryCode": "ID",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0214",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0215",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0216",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0217",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0218",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0219",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0220",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0221",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0222",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0223",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0224",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0225",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0226",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0227",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0228",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0229",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0230",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0231",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0232",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0233",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0234",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0235",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0236",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0237",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0238",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0239",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0240",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0241",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0242",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0243",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0244",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0245",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0246",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0247",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0248",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0249",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0250",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0251",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0252",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0253",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0254",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0255",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0256",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0257",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0258",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0259",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0260",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0261",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0262",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0263",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0264",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0265",
+      "country": "Inde",
+      "countryCode": "IN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0266",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0267",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0268",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0269",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0270",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0271",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0272",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0273",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0274",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0275",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0276",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0277",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0278",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0279",
+      "country": "Mauritanie",
+      "countryCode": "MR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0280",
+      "country": "Mauritanie",
+      "countryCode": "MR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0281",
+      "country": "Mauritanie",
+      "countryCode": "MR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0282",
+      "country": "Mauritanie",
+      "countryCode": "MR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0283",
+      "country": "Mauritanie",
+      "countryCode": "MR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "seizure"
+    },
+    {
+      "id": "CASE-0284",
+      "country": "Mauritanie",
+      "countryCode": "MR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "seizure"
+    },
+    {
+      "id": "CASE-0285",
+      "country": "Mexique",
+      "countryCode": "MX",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0286",
+      "country": "Mexique",
+      "countryCode": "MX",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0287",
+      "country": "Mexique",
+      "countryCode": "MX",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "seizure"
+    },
+    {
+      "id": "CASE-0288",
+      "country": "Nigeria",
+      "countryCode": "NG",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0289",
+      "country": "Pérou",
+      "countryCode": "PE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0290",
+      "country": "Pérou",
+      "countryCode": "PE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0291",
+      "country": "Philippines",
+      "countryCode": "PH",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0292",
+      "country": "Philippines",
+      "countryCode": "PH",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0293",
+      "country": "Philippines",
+      "countryCode": "PH",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0294",
+      "country": "Philippines",
+      "countryCode": "PH",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0295",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "multiple",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0296",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0297",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0298",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0299",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0300",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0301",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0302",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0303",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0304",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0305",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0306",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0307",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0308",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0309",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0310",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0311",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0312",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0313",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0314",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0315",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0316",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0317",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0318",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0319",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0320",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0321",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0322",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0323",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "seizure"
+    },
+    {
+      "id": "CASE-0324",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "seizure"
+    },
+    {
+      "id": "CASE-0325",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "seizure"
+    },
+    {
+      "id": "CASE-0326",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "unspecified"
+    },
+    {
+      "id": "CASE-0327",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0328",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0329",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0330",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0331",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0332",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0333",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0334",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0335",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0336",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0337",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0338",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0339",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0340",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0341",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0342",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0343",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0344",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0345",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0346",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0347",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0348",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0349",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0350",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0351",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0352",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0353",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0354",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0355",
+      "country": "Serbie",
+      "countryCode": "RS",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0356",
+      "country": "Tunisie",
+      "countryCode": "TN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0357",
+      "country": "Tunisie",
+      "countryCode": "TN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0358",
+      "country": "Tunisie",
+      "countryCode": "TN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0359",
+      "country": "Tunisie",
+      "countryCode": "TN",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "obstruction"
+    },
+    {
+      "id": "CASE-0360",
+      "country": "Turquie",
+      "countryCode": "TR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0361",
+      "country": "Turquie",
+      "countryCode": "TR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0362",
+      "country": "Turquie",
+      "countryCode": "TR",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0363",
+      "country": "Turquie",
+      "countryCode": "TR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0364",
+      "country": "Turquie",
+      "countryCode": "TR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0365",
+      "country": "Turquie",
+      "countryCode": "TR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0366",
+      "country": "Turquie",
+      "countryCode": "TR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0367",
+      "country": "Turquie",
+      "countryCode": "TR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0368",
+      "country": "Turquie",
+      "countryCode": "TR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0369",
+      "country": "Turquie",
+      "countryCode": "TR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0370",
+      "country": "Turquie",
+      "countryCode": "TR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0371",
+      "country": "Turquie",
+      "countryCode": "TR",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "unspecified"
+    },
+    {
+      "id": "CASE-0372",
+      "country": "Ukraine",
+      "countryCode": "UA",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0373",
+      "country": "États-Unis",
+      "countryCode": "US",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0374",
+      "country": "États-Unis",
+      "countryCode": "US",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0375",
+      "country": "États-Unis",
+      "countryCode": "US",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "arrest"
+    },
+    {
+      "id": "CASE-0376",
+      "country": "États-Unis",
+      "countryCode": "US",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0377",
+      "country": "États-Unis",
+      "countryCode": "US",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0378",
+      "country": "États-Unis",
+      "countryCode": "US",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0379",
+      "country": "États-Unis",
+      "countryCode": "US",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0380",
+      "country": "États-Unis",
+      "countryCode": "US",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0381",
+      "country": "États-Unis",
+      "countryCode": "US",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0382",
+      "country": "États-Unis",
+      "countryCode": "US",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0383",
+      "country": "Venezuela",
+      "countryCode": "VE",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0384",
+      "country": "Venezuela",
+      "countryCode": "VE",
+      "year": 2026,
+      "author": "police",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0385",
+      "country": "Afrique du Sud",
+      "countryCode": "ZA",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0386",
+      "country": "Afrique du Sud",
+      "countryCode": "ZA",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0387",
+      "country": "Afrique du Sud",
+      "countryCode": "ZA",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "physical"
+    },
+    {
+      "id": "CASE-0388",
+      "country": "Afrique du Sud",
+      "countryCode": "ZA",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    },
+    {
+      "id": "CASE-0389",
+      "country": "Afrique du Sud",
+      "countryCode": "ZA",
+      "year": 2026,
+      "author": "other",
+      "violenceType": "verbal"
+    }
+  ],
+  "typical": [
+    {
+      "id": "TYPICAL-001",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 0
+    },
+    {
+      "id": "TYPICAL-002",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 1
+    },
+    {
+      "id": "TYPICAL-003",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 2
+    },
+    {
+      "id": "TYPICAL-004",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 3
+    },
+    {
+      "id": "TYPICAL-005",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 4
+    },
+    {
+      "id": "TYPICAL-006",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 5
+    },
+    {
+      "id": "TYPICAL-007",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 6
+    },
+    {
+      "id": "TYPICAL-008",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 7
+    },
+    {
+      "id": "TYPICAL-009",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 8
+    },
+    {
+      "id": "TYPICAL-010",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 9
+    },
+    {
+      "id": "TYPICAL-011",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 10
+    },
+    {
+      "id": "TYPICAL-012",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 11
+    },
+    {
+      "id": "TYPICAL-013",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 12
+    },
+    {
+      "id": "TYPICAL-014",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 13
+    },
+    {
+      "id": "TYPICAL-015",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 14
+    },
+    {
+      "id": "TYPICAL-016",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 15
+    },
+    {
+      "id": "TYPICAL-017",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 16
+    },
+    {
+      "id": "TYPICAL-018",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 17
+    },
+    {
+      "id": "TYPICAL-019",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 18
+    },
+    {
+      "id": "TYPICAL-020",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 19
+    },
+    {
+      "id": "TYPICAL-021",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 20
+    },
+    {
+      "id": "TYPICAL-022",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 21
+    },
+    {
+      "id": "TYPICAL-023",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 22
+    },
+    {
+      "id": "TYPICAL-024",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 23
+    },
+    {
+      "id": "TYPICAL-025",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 24
+    },
+    {
+      "id": "TYPICAL-026",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 25
+    },
+    {
+      "id": "TYPICAL-027",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 26
+    },
+    {
+      "id": "TYPICAL-028",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 27
+    },
+    {
+      "id": "TYPICAL-029",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 28
+    },
+    {
+      "id": "TYPICAL-030",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 29
+    },
+    {
+      "id": "TYPICAL-031",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 30
+    },
+    {
+      "id": "TYPICAL-032",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 31
+    },
+    {
+      "id": "TYPICAL-033",
+      "author": "police",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 32
+    },
+    {
+      "id": "TYPICAL-034",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 33
+    },
+    {
+      "id": "TYPICAL-035",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 34
+    },
+    {
+      "id": "TYPICAL-036",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 35
+    },
+    {
+      "id": "TYPICAL-037",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 36
+    },
+    {
+      "id": "TYPICAL-038",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 37
+    },
+    {
+      "id": "TYPICAL-039",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 38
+    },
+    {
+      "id": "TYPICAL-040",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 39
+    },
+    {
+      "id": "TYPICAL-041",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 40
+    },
+    {
+      "id": "TYPICAL-042",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 41
+    },
+    {
+      "id": "TYPICAL-043",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 42
+    },
+    {
+      "id": "TYPICAL-044",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 43
+    },
+    {
+      "id": "TYPICAL-045",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 44
+    },
+    {
+      "id": "TYPICAL-046",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 45
+    },
+    {
+      "id": "TYPICAL-047",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 46
+    },
+    {
+      "id": "TYPICAL-048",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 47
+    },
+    {
+      "id": "TYPICAL-049",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 48
+    },
+    {
+      "id": "TYPICAL-050",
+      "author": "police",
+      "violenceType": "arrest",
+      "representative": true,
+      "typicalOrder": 49
+    },
+    {
+      "id": "TYPICAL-051",
+      "author": "police",
+      "violenceType": "verbal",
+      "representative": true,
+      "typicalOrder": 50
+    },
+    {
+      "id": "TYPICAL-052",
+      "author": "police",
+      "violenceType": "verbal",
+      "representative": true,
+      "typicalOrder": 51
+    },
+    {
+      "id": "TYPICAL-053",
+      "author": "police",
+      "violenceType": "verbal",
+      "representative": true,
+      "typicalOrder": 52
+    },
+    {
+      "id": "TYPICAL-054",
+      "author": "police",
+      "violenceType": "obstruction",
+      "representative": true,
+      "typicalOrder": 53
+    },
+    {
+      "id": "TYPICAL-055",
+      "author": "police",
+      "violenceType": "obstruction",
+      "representative": true,
+      "typicalOrder": 54
+    },
+    {
+      "id": "TYPICAL-056",
+      "author": "police",
+      "violenceType": "obstruction",
+      "representative": true,
+      "typicalOrder": 55
+    },
+    {
+      "id": "TYPICAL-057",
+      "author": "police",
+      "violenceType": "obstruction",
+      "representative": true,
+      "typicalOrder": 56
+    },
+    {
+      "id": "TYPICAL-058",
+      "author": "police",
+      "violenceType": "obstruction",
+      "representative": true,
+      "typicalOrder": 57
+    },
+    {
+      "id": "TYPICAL-059",
+      "author": "police",
+      "violenceType": "obstruction",
+      "representative": true,
+      "typicalOrder": 58
+    },
+    {
+      "id": "TYPICAL-060",
+      "author": "police",
+      "violenceType": "obstruction",
+      "representative": true,
+      "typicalOrder": 59
+    },
+    {
+      "id": "TYPICAL-061",
+      "author": "police",
+      "violenceType": "seizure",
+      "representative": true,
+      "typicalOrder": 60
+    },
+    {
+      "id": "TYPICAL-062",
+      "author": "police",
+      "violenceType": "seizure",
+      "representative": true,
+      "typicalOrder": 61
+    },
+    {
+      "id": "TYPICAL-063",
+      "author": "police",
+      "violenceType": "unspecified",
+      "representative": true,
+      "typicalOrder": 62
+    },
+    {
+      "id": "TYPICAL-064",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 63
+    },
+    {
+      "id": "TYPICAL-065",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 64
+    },
+    {
+      "id": "TYPICAL-066",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 65
+    },
+    {
+      "id": "TYPICAL-067",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 66
+    },
+    {
+      "id": "TYPICAL-068",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 67
+    },
+    {
+      "id": "TYPICAL-069",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 68
+    },
+    {
+      "id": "TYPICAL-070",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 69
+    },
+    {
+      "id": "TYPICAL-071",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 70
+    },
+    {
+      "id": "TYPICAL-072",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 71
+    },
+    {
+      "id": "TYPICAL-073",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 72
+    },
+    {
+      "id": "TYPICAL-074",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 73
+    },
+    {
+      "id": "TYPICAL-075",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 74
+    },
+    {
+      "id": "TYPICAL-076",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 75
+    },
+    {
+      "id": "TYPICAL-077",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 76
+    },
+    {
+      "id": "TYPICAL-078",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 77
+    },
+    {
+      "id": "TYPICAL-079",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 78
+    },
+    {
+      "id": "TYPICAL-080",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 79
+    },
+    {
+      "id": "TYPICAL-081",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 80
+    },
+    {
+      "id": "TYPICAL-082",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 81
+    },
+    {
+      "id": "TYPICAL-083",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 82
+    },
+    {
+      "id": "TYPICAL-084",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 83
+    },
+    {
+      "id": "TYPICAL-085",
+      "author": "other",
+      "violenceType": "physical",
+      "representative": true,
+      "typicalOrder": 84
+    },
+    {
+      "id": "TYPICAL-086",
+      "author": "other",
+      "violenceType": "verbal",
+      "representative": true,
+      "typicalOrder": 85
+    },
+    {
+      "id": "TYPICAL-087",
+      "author": "other",
+      "violenceType": "verbal",
+      "representative": true,
+      "typicalOrder": 86
+    },
+    {
+      "id": "TYPICAL-088",
+      "author": "other",
+      "violenceType": "verbal",
+      "representative": true,
+      "typicalOrder": 87
+    },
+    {
+      "id": "TYPICAL-089",
+      "author": "other",
+      "violenceType": "verbal",
+      "representative": true,
+      "typicalOrder": 88
+    },
+    {
+      "id": "TYPICAL-090",
+      "author": "other",
+      "violenceType": "verbal",
+      "representative": true,
+      "typicalOrder": 89
+    },
+    {
+      "id": "TYPICAL-091",
+      "author": "other",
+      "violenceType": "verbal",
+      "representative": true,
+      "typicalOrder": 90
+    },
+    {
+      "id": "TYPICAL-092",
+      "author": "other",
+      "violenceType": "verbal",
+      "representative": true,
+      "typicalOrder": 91
+    },
+    {
+      "id": "TYPICAL-093",
+      "author": "other",
+      "violenceType": "verbal",
+      "representative": true,
+      "typicalOrder": 92
+    },
+    {
+      "id": "TYPICAL-094",
+      "author": "other",
+      "violenceType": "verbal",
+      "representative": true,
+      "typicalOrder": 93
+    },
+    {
+      "id": "TYPICAL-095",
+      "author": "other",
+      "violenceType": "verbal",
+      "representative": true,
+      "typicalOrder": 94
+    },
+    {
+      "id": "TYPICAL-096",
+      "author": "other",
+      "violenceType": "obstruction",
+      "representative": true,
+      "typicalOrder": 95
+    },
+    {
+      "id": "TYPICAL-097",
+      "author": "other",
+      "violenceType": "obstruction",
+      "representative": true,
+      "typicalOrder": 96
+    },
+    {
+      "id": "TYPICAL-098",
+      "author": "other",
+      "violenceType": "seizure",
+      "representative": true,
+      "typicalOrder": 97
+    },
+    {
+      "id": "TYPICAL-099",
+      "author": "other",
+      "violenceType": "seizure",
+      "representative": true,
+      "typicalOrder": 98
+    },
+    {
+      "id": "TYPICAL-100",
+      "author": "other",
+      "violenceType": "unspecified",
+      "representative": true,
+      "typicalOrder": 99
+    }
+  ]
+}
