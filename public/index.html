@@ -1,290 +1,265 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
-  <head>
-    <meta charset="utf-8" />
-<!-- publication:start -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-g7rEta9+njZZuda8Iy1M2oHkxg7UbGr7muzLtnAVxvc='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
-<meta name="referrer" content="no-referrer">
-<meta name="robots" content="noindex, nofollow">
-<meta name="app-version" content="6a2b9e30e91507b1">
-<link rel="icon" href="assets/icons/rsf-logo.svg?v=6a2b9e30e91507b1" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/Electrolize-Regular.ttf?v=6a2b9e30e91507b1" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="css/styles.css?v=6a2b9e30e91507b1" integrity="sha384-cluoj35EbMhMT+KcS3o8SMr8XDA3814NQAZ6O7/ycmO770ZUW30T4k7JZq79v8Ti" crossorigin="anonymous">
-<link rel="stylesheet" href="css/route-legend.css?v=6a2b9e30e91507b1" integrity="sha384-TZrWsJTcK0qaFDBoR4c1SZXvNUsvowPlQqq7iMuIx3eqlS4fT9O53wRVxSyAPrcj" crossorigin="anonymous">
-<link rel="stylesheet" href="css/comparison.css?v=6a2b9e30e91507b1" integrity="sha384-kgO6NFF4z/ohnP3ZN9UNH0YkE4K2+013peSV3HH6XaYrOYTHAgaK3Id7QVmeQOH1" crossorigin="anonymous">
-<script type="importmap">
-{
-  "imports": {
-    "./JS/app.js": "./JS/app.js?v=6a2b9e30e91507b1",
-    "./JS/config.js": "./JS/config.js?v=6a2b9e30e91507b1",
-    "./JS/core/model.js": "./JS/core/model.js?v=6a2b9e30e91507b1",
-    "./JS/core/resources.js": "./JS/core/resources.js?v=6a2b9e30e91507b1",
-    "./JS/core/routing.js": "./JS/core/routing.js?v=6a2b9e30e91507b1",
-    "./JS/core/security.js": "./JS/core/security.js?v=6a2b9e30e91507b1",
-    "./JS/data/normalize.js": "./JS/data/normalize.js?v=6a2b9e30e91507b1",
-    "./JS/data/schema.js": "./JS/data/schema.js?v=6a2b9e30e91507b1",
-    "./JS/graphics/route-groups.js": "./JS/graphics/route-groups.js?v=6a2b9e30e91507b1",
-    "./JS/graphics/scene.js": "./JS/graphics/scene.js?v=6a2b9e30e91507b1",
-    "./JS/i18n/en.js": "./JS/i18n/en.js?v=6a2b9e30e91507b1",
-    "./JS/i18n/fr.js": "./JS/i18n/fr.js?v=6a2b9e30e91507b1",
-    "./JS/i18n/index.js": "./JS/i18n/index.js?v=6a2b9e30e91507b1",
-    "./JS/presentation.js": "./JS/presentation.js?v=6a2b9e30e91507b1",
-    "./JS/reglages.js": "./JS/reglages.js?v=6a2b9e30e91507b1",
-    "./JS/ui/route-legend.js": "./JS/ui/route-legend.js?v=6a2b9e30e91507b1"
-  }
-}
-</script>
-<script type="module" src="JS/app.js?v=6a2b9e30e91507b1" integrity="sha384-inMerGzMVhXRaqGBtDYIYufWZl/SI0qfi+LjpmocUnOK3AAEQYemGFrmmcOsLqwo" crossorigin="anonymous"></script>
-<!-- publication:end -->
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#fcfcfa" />
-    <meta
-      name="description"
-      content="Récit interactif et parcours par pays des violences contre les journalistes en manifestation, à partir des données fournies."
-    />
-    <title>Violences commises dans le monde en 2026 contre les journalistes couvrant les manifestations</title>
-    <link rel="alternate" hreflang="fr" href="./" />
-    <link rel="alternate" hreflang="en" href="./?lang=en" />
-  </head>
-  <body data-page="scrolly" data-country="">
-    <div class="visual-stage" id="visual-stage">
-      <canvas
-        id="scene"
-        role="img"
-        aria-label="Plan animé de News City et parcours de manifestation"
-        data-i18n-aria-label="scene.initial"
-      ></canvas>
-      <div class="scene-wash" aria-hidden="true"></div>
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org https://server.arcgisonline.com; font-src 'self'; connect-src 'self' https://tiles.openfreemap.org https://server.arcgisonline.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bilan des journalistes tués, emprisonnés, disparus et otages dans le monde</title>
+  <link rel="icon" type="image/vnd.icon" href="logo.svg?v=2026-10-13-1-reglages-bilan2">
+
+  <link rel="stylesheet" href="css/fonts.css?v=2026-10-27-security-2">
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="vendor/leaflet-1.9.4/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+  <script src="vendor/leaflet-1.9.4/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>
+
+  <!-- OpenFreeMap via MapLibre dans Leaflet -->
+  <link rel="stylesheet" href="vendor/maplibre-6.15.0/maplibre-gl.css" integrity="sha384-S+OnE5M4U3Qc2nR0RgljGrVs06xqfRg8L7uFk/pOF5+sRuSDG4oKkqKZmFrx7w09" crossorigin="anonymous">
+  
+
+  <!-- MarkerCluster -->
+  <link rel="stylesheet" href="vendor/markercluster-1.5.3/MarkerCluster.css" integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="anonymous">
+  <link rel="stylesheet" href="vendor/markercluster-1.5.3/MarkerCluster.Default.css" integrity="sha384-wgw+aLYNQ7dlhK47ZPK7FRACiq7ROZwgFNg0m04avm4CaXS+Z9Y7nMu8yNjBKYC+" crossorigin="anonymous">
+  <script src="vendor/markercluster-1.5.3/leaflet.markercluster.js" integrity="sha384-eXVCORTRlv4FUUgS/xmOyr66XBVraen8ATNLMESp92FKXLAMiKkerixTiBvXriZr" crossorigin="anonymous"></script>
+  <link id="app-stylesheet" rel="stylesheet" href="css/style.css?v=2026-10-27-fonts-loader-1">
+  <link rel="stylesheet" href="css/themes.css?v=2026-10-26-dark-actions-1">
+  <link rel="stylesheet" href="css/nearbyNavigation.css?v=2026-10-22-nearby-nav-2">
+  <script src="JS/embed.js?v=2026-10-27-security-2"></script>
+  <script type="module" src="JS/bootstrap.js?v=2026-11-05-cartography-occupation-1"></script>
+
+</head>
+
+<body id="rsf-map-app">
+  <div id="loading-overlay">
+    <div class="loading-box">
+      <h1 class="loading-title">RSF Data</h1>
+      <h2 class="loading-subtitle">
+        Bilan des exactions contre les journalistes dans le monde
+      </h2>
+
+      <div class="loading-bar">
+        <div class="loading-bar-fill" id="loading-bar-fill"></div>
+      </div>
+
+      <p class="loading-subtext">Chargement de la carte…</p>
+      <button id="loading-retry" class="loading-retry" type="button" hidden>Réessayer</button>
     </div>
-    <header class="site-header">
-      <a
-        class="brand header-brand"
-        href="./"
-        data-i18n-aria-label="brand.home"
-        aria-label="RSF — début du récit"
-        ><img
-          class="brand-logo"
-          src="assets/icons/rsf-logo.svg?v=6a2b9e30e91507b1"
-          width="52"
-          height="36"
-          data-i18n-alt="brand.alt"
-          alt="RSF — Reporters sans frontières"
-      /></a>
-      <h1 class="infographic-title" data-i18n="page.title">Violences commises dans le monde en 2026 contre les journalistes couvrant les manifestations</h1>
-    </header>
-    <main>
-      <section
-        class="scrolly"
-        id="story"
-        aria-label="Récit au défilement"
-        data-i18n-aria-label="story.label"
-      >
-        <article class="story-step" id="news-city" data-step="0">
-          <div class="step-card">
-            <h2 tabindex="-1" data-i18n="story.intro.title">Ceci est News City</h2>
-            <p data-i18n="story.intro.description">Une ville fictive où se déroule aujourd'hui une manifestation.</p>
-          </div>
-        </article>
-        <article class="story-step" id="cent-journalistes" data-step="1">
-          <div class="step-card">
-            <h2 data-i18n="story.neutral.title">À News City, 100 journalistes vont subir des violences en couvrant la manifestation.</h2>
-            <p data-i18n="story.neutral.description">Cette carte représente la répartition moyenne des 389 cas d’entraves et violences contre des journalistes en manifestation dans le monde en 2026.</p>
-          </div>
-        </article>
-        <article class="story-step" id="forces-ordre" data-step="2">
-          <div class="step-card">
-            <h2 data-i18n="story.police.title">En 2026, sur 100 journalistes en moyenne,</h2>
-            <p data-i18n="story.police.police">63 subissent des violences imputables aux forces de l’ordre et aux autorités.</p>
-            <p data-i18n="story.police.other">37 par des manifestants ou des tiers inconnus.</p>
-          </div>
-        </article>
-        <article class="story-step" id="violences-police" data-step="3">
-          <div class="step-card">
-            <h2 data-i18n="story.policeTypes.title">Pour les cas attribués aux forces de l’ordre et autorités,</h2>
-            <p data-i18n="story.types.description">les violences se répartissent ainsi :</p>
-            <ul
-              class="violence-list"
-              id="police-violence-list"
-              data-i18n-aria-label="story.policeTypes.title"
-            ></ul>
-          </div>
-        </article>
-        <article class="story-step" id="autres-auteurs" data-step="4">
-          <div class="step-card">
-            <h2 data-i18n="story.otherTypes.title">Pour les cas attribués aux manifestants ou à des tiers inconnus,</h2>
-            <p data-i18n="story.types.description">les violences se répartissent ainsi :</p>
-            <ul
-              class="violence-list"
-              id="other-violence-list"
-              data-i18n-aria-label="story.otherTypes.title"
-            ></ul>
-          </div>
-        </article>
-        <article class="story-step" id="ville-type" data-step="5">
-          <div class="step-card">
-            <h2 data-i18n="story.overview.title">Aller plus loin</h2>
-            <p data-i18n="story.overview.description">En 2026, RSF recense dans le monde 389 violences contre des journalistes en manifestation réparties dans 25 pays.</p>
-            <a class="text-action" id="world-data-link" href="./"
-              ><span data-i18n="story.worldAction">Voir les données mondiales</span></a
-            >
-          </div>
-        </article>
-      </section>
-      <section
-        class="explorer"
-        id="explorer"
-        aria-label="Détails des pays"
-        data-i18n-aria-label="panel.label"
-      >
-        <button
-          class="explorer-toggle"
-          id="explorer-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="explorer-content"
-        >
-          <span class="sr-only" id="explorer-toggle-label">Ouvrir les détails</span
-          ><span data-i18n="stats.open">Statistiques</span
-          ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6" /></svg>
+  </div>
+
+  <!-- === Overlay tutoriel === -->
+  <div id="tutorial-overlay" class="tutorial-hidden">
+    <div class="tutorial-backdrop"></div>
+    <div id="tutorial-focus" class="tutorial-focus" aria-hidden="true"></div>
+    <div class="tutorial-card">
+      <p id="tutorial-step" class="tutorial-step"></p>
+      <h3 id="tutorial-title"></h3>
+      <p id="tutorial-body"></p>
+
+      <div class="tutorial-actions">
+        <button id="tutorial-skip-btn" class="tutorial-btn-ghost">Passer</button>
+
+        <button id="tutorial-lang-btn" class="tutorial-btn-lang">
+          Switch to English
         </button>
-        <div class="explorer-surface">
-          <button
-            class="panel-close"
-            id="explorer-close"
-            type="button"
-            aria-label="Fermer les détails"
-            data-i18n-aria-label="panel.close"
-            data-i18n="stats.close"
-          >Fermer</button>
-          <aside
-            class="explorer-panel"
-            id="explorer-content"
-            aria-labelledby="explorer-title"
-            tabindex="0"
-            hidden
-            inert
-          >
-            <div class="explorer-heading">
-              <h2 id="explorer-title" tabindex="-1">Comparer les pays</h2>
-              <p id="explorer-description" data-i18n="panel.worldDescription">Cliquez sur un pays pour voir le détail.</p>
-            </div>
-            <div id="comparison-panel">
-              <div class="world-totals">
-                <div>
-                  <strong id="country-total">25</strong>
-                  <span data-i18n="panel.countries">pays</span>
-                </div>
-                <div>
-                  <strong id="world-total">389</strong>
-                  <span data-i18n="panel.cases">cas recensés</span>
-                </div>
-              </div>
-              <div
-                class="country-chart-legend"
-                id="country-chart-legend"
-                role="group"
-                aria-label="Auteurs des violences dans les pays"
-                data-i18n-aria-label="chart.legend"
-              ></div>
-              <div
-                class="country-list"
-                id="country-list"
-                role="group"
-                aria-label="Explorer un pays"
-                data-i18n-aria-label="panel.countryList"
-              ></div>
-            </div>
-            <div id="city-panel" hidden>
-              <div class="city-count">
-                <strong id="city-total">0</strong>
-                <span data-i18n="panel.cases">cas recensés</span>
-              </div>
-              <div class="actor-counts" id="actor-counts"></div>
-              <table class="violence-table">
-                <caption data-i18n="panel.violenceCaption">Types de violences répertoriées</caption>
-                <thead>
-                  <tr>
-                    <th scope="col" data-i18n="panel.violence">Violence</th>
-                    <th scope="col" data-i18n="panel.casesColumn">Cas</th>
-                    <th scope="col" data-i18n="panel.authorsColumn">Auteurs</th>
-                  </tr>
-                </thead>
-                <tbody id="violence-rows"></tbody>
-              </table>
-            </div>
-          </aside>
-        </div>
-      </section>
-    </main>
-    <footer class="page-footer">
-      <nav
-        class="story-progress"
-        id="story-progress"
-        aria-label="Parcourir le récit"
-        data-i18n-aria-label="nav.progress"
-      ></nav>
-      <div class="footer-line">
-        <nav class="footer-actions" aria-label="Navigation" data-i18n-aria-label="nav.label">
-          <a
-            id="reset-button"
-            href="./"
-            aria-label="Recommencer toute l’introduction"
-            data-i18n-aria-label="nav.restartLabel"
-            ><svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 8a8 8 0 1 1-.2 8M5 3v5h5" /></svg
-            ><span data-i18n="nav.restart">Recommencer</span></a
-          ><a id="return-countries-button" href="./" hidden
-            ><span data-i18n="nav.countries">Revenir aux pays</span></a
-          >
-        </nav>
-        <div class="footer-branding">
-          <p class="footer-credits" data-i18n="footer.credits" data-i18n-title="footer.credits">Illustrations RSF · données issues du monitoring de Reporters sans frontières · 2026</p>
-          <a
-            class="brand footer-brand"
-            href="./"
-            data-i18n-aria-label="brand.home"
-            aria-label="RSF — début du récit"
-            ><img
-              class="brand-logo"
-              src="assets/icons/rsf-logo.svg?v=6a2b9e30e91507b1"
-              width="36"
-              height="25"
-              data-i18n-alt="brand.alt"
-              alt="RSF — Reporters sans frontières"
-          /></a>
+
+        <button id="tutorial-next-btn" class="tutorial-btn-main">Montrez-moi</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- === Carte === -->
+  <div id="map"></div>
+
+  <section id="map-title-panel" class="map-title-panel" aria-label="Filtres et synthese">
+    <div id="map-title-toggle" class="map-title-heading" role="button" tabindex="0" aria-expanded="true">
+      <img class="map-title-logo" src="logo.svg?v=2026-10-08-reglages-bilan2" alt="RSF">
+      <h1 class="map-title-text">Bilan des exactions contre les journalistes dans le monde</h1>
+    </div>
+
+    <div id="map-title-content" class="map-title-content">
+      <div class="title-filter-grid" aria-label="Filtres de la carte">
+        <select id="title-country-select" aria-label="Pays">
+          <option value="">Tous les pays</option>
+        </select>
+        <select id="title-area-select" aria-label="Région">
+          <option value="">Toutes les régions</option>
+        </select>
+        <label id="title-calendar-start-button" class="title-date-control title-date-start" role="button" tabindex="0"
+          data-calendar-input="title-calendar-start">
+          <span id="title-calendar-start-label">Début</span>
+          <input id="title-calendar-start" class="title-date-input" type="date" autocomplete="off"
+            aria-labelledby="title-calendar-start-label">
+        </label>
+        <label id="title-calendar-end-button" class="title-date-control title-date-end" role="button" tabindex="0"
+          data-calendar-input="title-calendar-end">
+          <span id="title-calendar-end-label">Fin</span>
+          <input id="title-calendar-end" class="title-date-input" type="date" autocomplete="off"
+            aria-labelledby="title-calendar-end-label">
+        </label>
+      </div>
+
+      <div id="header-legend" class="title-category-list" aria-label="Categories"></div>
+      <button id="title-clear-filters" class="clear-filters-button title-clear-filters" type="button" hidden>Supprimer
+        les filtres</button>
+      <p class="map-title-credit">Graphiques et carte : <i>Vianney Loriquet / RSF.</i> Dessins et illustrations :
+        <i>Christina Atik.</i>
+      </p>
+    </div>
+  </section>
+
+  <div class="utility-menu" id="utility-menu">
+    <button id="utility-menu-toggle" class="utility-menu-toggle" type="button" aria-label="Ouvrir le menu"
+      aria-expanded="false" aria-controls="utility-menu-panel"><span aria-hidden="true"><i></i></span></button>
+    <div id="utility-menu-panel" class="utility-menu-panel" hidden>
+      <div class="utility-menu-field">
+        <span>Langue</span>
+        <div class="language-toggle" role="group" aria-label="Langue">
+          <button class="lang-btn lang-active active" data-lang="fr" type="button" aria-pressed="true">FR</button>
+          <button class="lang-btn" data-lang="en" type="button" aria-pressed="false">EN</button>
         </div>
       </div>
-    </footer>
-    <p class="map-hint" id="scene-hint" hidden>
-      Les répartitions par auteur et par violence sont dans le panneau du pays.
-    </p>
-    <div class="loading" id="loading" aria-busy="true">
-      <section class="loading-box" aria-labelledby="loading-title">
-        <h2 class="loading-title" id="loading-title" data-i18n="loading.brand">RSF Data</h2>
-        <p class="loading-subtitle" data-i18n="loading.description">Violences contre les journalistes en manifestation</p>
-        <div
-          class="loading-bar"
-          id="loading-progress"
-          role="progressbar"
-          aria-labelledby="loading-title"
-          aria-describedby="loading-status"
-          aria-valuemin="0"
-          aria-valuemax="100"
-          aria-valuenow="0"
-        >
-          <span class="loading-bar-fill" id="loading-bar-fill"></span>
-        </div>
-        <p class="loading-subtext" id="loading-status" role="status" data-i18n="loading">Chargement de l’infographie…</p>
-        <button
-          class="loading-retry"
-          id="loading-retry"
-          type="button"
-          data-i18n="loading.retry"
-          hidden
-        >Réessayer</button>
-      </section>
+      <button id="tutorial-replay-btn" class="utility-menu-item" type="button">Tutoriel</button>
+      <button id="utility-events-toggle" class="utility-menu-item" type="button">Liste des cas</button>
+      <button id="utility-choropleth-toggle" class="utility-menu-item" type="button" aria-pressed="false">Mode
+        choropleth</button>
+      <button id="utility-country-toggle" class="utility-menu-item" type="button">Statistiques pays</button>
+      <button id="utility-chart-toggle" class="utility-menu-item" type="button">Chronologie</button>
+      <button id="rsf-cartography-toggle" class="utility-menu-item" type="button">RSF cartographie</button>
     </div>
-    <p class="sr-only" id="accessible-summary" aria-live="polite" aria-atomic="true"></p>
-    <noscript data-i18n="noscript">Activez JavaScript pour lire ce récit interactif.</noscript>
-  </body>
+  </div>
+
+  <!-- === Panneau des événements === -->
+  <div id="event-panel" class="collapsed">
+    <div id="event-header">
+      <h3 class="panel-list-title">Liste des cas</h3>
+      <button id="close-event-panel" class="panel-close-button" type="button">Fermer</button>
+    </div>
+    <div class="panel-scroll-region">
+      <div id="event-list"></div>
+      <div class="panel-scroll-progress" role="scrollbar" tabindex="0" hidden
+        aria-label="Défilement de la liste des cas" aria-controls="event-list" aria-orientation="vertical"
+        aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+    </div>
+  </div>
+
+  <!-- === Panneau détails pays === -->
+  <div id="country-panel" class="collapsed">
+    <div id="country-header">
+      <h3 id="country-name">Statistiques</h3>
+      <button id="close-country-panel" class="panel-close-button" type="button">Fermer</button>
+    </div>
+
+    <div class="panel-scroll-region">
+      <div id="country-content">
+        <!-- Bloc chiffres globaux -->
+        <div id="country-meta" style="display:none;">
+          <div class="country-meta-line">
+            <span id="country-rank-label" class="meta-label">
+              Rang dans le Classement mondial de la liberté de la presse :
+            </span>
+            <span id="country-rank" class="meta-value">–</span>
+          </div>
+          <div class="country-meta-line">
+            <span id="country-score-label" class="meta-label">
+              Score global :
+            </span>
+            <span id="country-score" class="meta-value">–</span>
+          </div>
+        </div>
+
+        <div id="country-placeholder">
+        </div>
+
+        <!-- Description pays -->
+        <div id="country-description-wrapper">
+          <p id="country-description"></p>
+          <a id="country-cta" href="#" target="_blank" rel="noopener noreferrer" class="country-cta"
+            style="display:none;">
+            Voir la fiche complète du pays
+          </a>
+        </div>
+
+        <!-- Graphiques -->
+        <div id="country-charts">
+          <div id="country-chart-tabs"></div>
+          <div id="country-chart-container"></div>
+        </div>
+      </div>
+      <div class="panel-scroll-progress" role="scrollbar" tabindex="0" hidden aria-label="Défilement des statistiques"
+        aria-controls="country-content" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100"
+        aria-valuenow="0"></div>
+    </div>
+
+    <div id="country-footer">
+      <p class="country-footer-note">
+        Graphiques et carte : <i>Vianney Loriquet / RSF.</i>
+      </p>
+    </div>
+  </div>
+
+  <div id="bottom-chart-panel" class="bottom-chart collapsed" aria-hidden="true">
+    <div class="bottom-chart-header">
+      <div>
+        <h3 class="bottom-chart-title">Chronologie</h3>
+        <p class="bottom-chart-subtitle hidden"></p>
+      </div>
+      <button id="close-bottom-chart" class="panel-close-button" type="button">Fermer</button>
+    </div>
+
+    <div class="bottom-chart-body">
+      <div class="bottom-chart-canvas-wrap">
+        <canvas id="bottom-chart-canvas"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div id="rsf-cartography-modal" class="rsf-cartography-modal hidden" role="dialog" aria-modal="true"
+    aria-hidden="true" aria-labelledby="rsf-cartography-title" hidden>
+    <div class="rsf-cartography-backdrop" data-close-rsf-cartography></div>
+    <section class="rsf-cartography-card" role="document">
+      <header class="rsf-cartography-header">
+        <h2 id="rsf-cartography-title">RSF cartographie</h2>
+        <button id="rsf-cartography-close" class="rsf-cartography-close" type="button" aria-label="Fermer"
+          data-close-rsf-cartography>×</button>
+      </header>
+      <div class="rsf-cartography-grid">
+        <a class="rsf-cartography-link" href="https://rsf-carte-journalistes-tues-disparus-otages-detenus-2025.rsf.org/"
+          target="_blank" rel="noopener noreferrer">
+          <img src="assets/carte_bilan.png" alt="" loading="lazy">
+          <span>Violences contre les journalistes dans le monde (édition 2026)</span>
+        </a>
+        <a class="rsf-cartography-link" href="https://ukraine-mobilisation.rsf.org/" target="_blank"
+          rel="noopener noreferrer">
+          <img src="assets/carte_ukraine.png" alt="" loading="lazy">
+          <span>Surveillance des violences contre les journalistes en Ukraine</span>
+        </a>
+        <a class="rsf-cartography-link" href="https://grands-lacs.rsf.org/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/grands-lacs.png" alt="" loading="lazy">
+          <span>Surveillance des violences contre les journalistes dans la région des Grands Lacs africains</span>
+        </a>
+        <a class="rsf-cartography-link" href="https://routes-de-l-exil.data.rsf.org/" target="_blank"
+          rel="noopener noreferrer">
+          <img src="assets/carte_exil.png" alt="" loading="lazy">
+          <span>Les journalistes sur les routes de l'exil (édition 2021 à 2025)</span>
+        </a>
+        <a class="rsf-cartography-link" href="https://mexico-press-violations.data.rsf.org/"
+          target="_blank" rel="noopener noreferrer">
+          <img src="assets/carte_mexique.png" alt="" loading="lazy">
+          <span>Surveillance des assassinats de journalistes au Mexique</span>
+        </a>
+        <a class="rsf-cartography-link" href="https://lebanon-palestine-israel-violations-against-journalists.data.rsf.org/"
+          target="_blank" rel="noopener noreferrer">
+          <img src="assets/carte_moyen_orient.png" alt="" loading="lazy">
+          <span>Surveillance des violations envers les journalistes au Liban, en Palestine et en Israël</span>
+        </a>
+      </div>
+    </section>
+  </div>
+  <script async src="vendor/iframe-resizer-child-5.5.7/index.umd.js" integrity="sha384-O+iwzOEtFPBNZ2EuuhvcOeBsvwP1/NCn7CTVQKU4dI5BgX6HCgynUzocV5Ib4gZw" crossorigin="anonymous"></script>
+
+</body>
+
 </html>
