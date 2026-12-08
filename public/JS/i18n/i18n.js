@@ -21,7 +21,7 @@ export const TYPE_LABELS = {
   en: {
     "Disparus": "Missing",
     "Tués": "Killed",
-    "Otages": "Hostages",
+    "Otages": "Hostage",
     "Détenus": "Detained"
   }
 };
@@ -127,22 +127,22 @@ export const UI_STRINGS = {
       },
       step2: {
         title: "Map filters",
-        body: "The title component groups the country filter and abuse categories. The \"Clear filters\" button restores the full map view.",
+        body: "The map legend groups the country filter and abuse categories. The \"Clear filters\" button restores the full map view.",
         nextLabel: "Next"
       },
       step3: {
         title: "Navigation menu",
-        body: "The burger menu gathers language, tutorial, case list and country statistics controls. The active button turns red when its panel is open.",
+        body: "The button with three stripes is a menu where you can find language options, the tutorial, the list of cases and filters for country statistics. The button turns red when the panel is open.",
         nextLabel: "Next"
       },
       step4: {
-        title: "Case list",
-        body: "The case list opens in the right-hand panel. Click a case to center the map on the relevant country, then use \"Close\" to fold the panel away.",
+        title: "List of cases",
+        body: "The list of cases opens in the right-hand panel. Click a case to center the map on the relevant country, then use \"Close\" to fold the panel away.",
         nextLabel: "Next"
       },
       step5: {
         title: "Country statistics",
-        body: "The statistics panel shows the selected country, its rank and score in the World Press Freedom Index, plus summary charts. You can replay this tutorial from the burger menu.",
+        body: "The statistics panel shows the selected country, its rank and score in the World Press Freedom Index, plus summary charts. You can replay this tutorial from the menu from the button with three stripes.",
         nextLabel: "Finish"
       },
       skipLabel: "Skip"
@@ -152,12 +152,12 @@ export const UI_STRINGS = {
       selectCountry: "Select a country",
       statisticsTitle: "Statistics",
       statsScrollLabel: "Scroll statistics",
-      casesScrollLabel: "Scroll case list",
+      casesScrollLabel: "Scroll list of cases",
       allCountries: "All countries",
       allAreas: "All regions",
       calendarStart: "Start",
       calendarEnd: "End",
-      eventPanelTitle: "Case list",
+      eventPanelTitle: "List of cases",
       closeButton: "Close",
       clearFilters: "Clear filters",
       chartWhenCountry: "The category chart will appear here as soon as a country is selected.",
@@ -173,16 +173,16 @@ export const UI_STRINGS = {
       tutoButton: "Tutorial",
       tutorialLangButton: "Voir en Français",
       menuLanguage: "Language",
-      menuEvents: "Case list",
+      menuEvents: "List of cases",
       menuCountryStats: "Country statistics",
       menuTimeline: "Timeline",
       menuOpen: "Open menu",
       navigationProche: { evenement: "Go to the nearest event", groupe: "Go to the nearest group ({count} events)" },
-      rsfCartography: "RSF cartography",
+      rsfCartography: "RSF Maps",
       bottomChartTitle: "Timeline"
     },
     cartography: {
-      title: "RSF cartography",
+      title: "RSF Maps",
       close: "Close",
       cards: [
         "Violence against journalists worldwide (2026 edition)",

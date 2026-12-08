@@ -191,7 +191,7 @@ export const REGLAGES = {
   categories: [
     { cle: "Disparus", slug: "disparu", icone: "disparu.png", couleur: "#2196F3", labels: { fr: "Disparus", en: "Missing" }, valeursEntree: ["Disparus", "Missing"] },
     { cle: "Tués", slug: "tue", icone: "assassinat.png", couleur: "#dc143c", labels: { fr: "Tués", en: "Killed" }, valeursEntree: ["Tués", "Killed"] },
-    { cle: "Otages", slug: "otage", icone: "tentative.png", couleur: "#9C27B0", labels: { fr: "Otages", en: "Hostages" }, valeursEntree: ["Otages", "Hostages"] },
+    { cle: "Otages", slug: "otage", icone: "tentative.png", couleur: "#9C27B0", labels: { fr: "Otages", en: "Hostage" }, valeursEntree: ["Otages", "Hostages"] },
     { cle: "Détenus", slug: "detention", icone: "arrestation.png", couleur: "#00A5B5", labels: { fr: "Détenus", en: "Detained" }, valeursEntree: ["Détenus", "Detained"] }
   ],
   choropleth: {
