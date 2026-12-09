@@ -43,7 +43,7 @@ const FEATURES = REGLAGES.fonctionnalites;
 const FILES = REGLAGES.fichiers;
 const geojsonLevels = await importV(FILES.modules.geojsonLevels);
 const { createNearbyNavigator } = await importV(FILES.modules.nearbyNavigation);
-const { createBasemapLayer, createGeojsonRenderer, waitForBasemapReady, applyBasemapTheme, createBasemapControl, validateBasemaps } = await importV(FILES.modules.mapRendering);
+const { createBasemapLayer, createGeojsonRenderer, waitForBasemapReady, applyBasemapTheme, createBasemapControl, validateBasemaps, observeMapSize } = await importV(FILES.modules.mapRendering);
 const MAP_SETTINGS = REGLAGES.carte;
 const MAP_CRS = { mercator: L.CRS.EPSG3857 }[MAP_SETTINGS.projection];
 if (!MAP_CRS) throw new Error(`Projection non prise en charge : ${MAP_SETTINGS.projection}`);
@@ -1965,6 +1965,7 @@ async function initMap() {
     scrollWheelZoom: MAP_SETTINGS.scrollWheelZoom,
     zoomControl: false
   }).setView(INITIAL_CENTER, INITIAL_ZOOM);
+  observeMapSize(map);
   geojsonRenderer = createGeojsonRenderer({ L, getMaplibreMap: () => activeBasemap?.getMaplibreMap?.() || null });
   geojsonLevelsController = createGeojsonLevelsController({
     map, L, createGeojsonLayer: geojsonRenderer.createLayer, levels: FILES.geojson.niveauxAdministratifs, defaultStyle: REGLAGES.stylesGeojson?.niveauxAdministratifs, loadGeoJSON: async file => {

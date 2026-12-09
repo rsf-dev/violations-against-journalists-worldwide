@@ -7,7 +7,10 @@ body {
 }
 
 #map {
-  height: 100%;
+  /* iframe-resizer impose height:auto !important à html/body.
+     Une hauteur en % s'effondre alors à zéro ; le viewport reste celui de l'iframe. */
+  height: 100vh;
+  height: 100dvh;
   width: 100%;
 }
 

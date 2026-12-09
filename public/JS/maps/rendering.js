@@ -60,6 +60,41 @@ export function createBasemapControl({ L, map, entries, lang }) {
   return L.control.layers(layers, null, { position: "bottomright" }).addTo(map);
 }
 
+export function observeMapSize(map, { window: viewport = globalThis.window, document: page = globalThis.document } = {}) {
+  const container = map.getContainer();
+  let frame = null;
+  let stopped = false;
+
+  const refresh = () => {
+    frame = null;
+    if (stopped || page.visibilityState === "hidden" || !container.clientWidth || !container.clientHeight) return;
+    // Conserve le centre et le zoom ; Leaflet recalcule les tuiles et MapLibre son canvas.
+    map.invalidateSize({ animate: false, debounceMoveend: true });
+  };
+  const schedule = () => {
+    if (!stopped && frame === null) frame = viewport.requestAnimationFrame(refresh);
+  };
+  const observer = viewport.ResizeObserver ? new viewport.ResizeObserver(schedule) : null;
+  observer?.observe(container);
+  viewport.addEventListener("resize", schedule);
+  viewport.addEventListener("pageshow", schedule);
+  page.addEventListener("visibilitychange", schedule);
+
+  const stop = () => {
+    if (stopped) return;
+    stopped = true;
+    observer?.disconnect();
+    if (frame !== null) viewport.cancelAnimationFrame(frame);
+    viewport.removeEventListener("resize", schedule);
+    viewport.removeEventListener("pageshow", schedule);
+    page.removeEventListener("visibilitychange", schedule);
+    map.off("unload", stop);
+  };
+  map.on("unload", stop);
+  schedule();
+  return stop;
+}
+
 export function waitForBasemapReady(layer, { timeoutMs = 30000 } = {}) {
   const gl = layer.getMaplibreMap?.();
   const target = gl || layer;
